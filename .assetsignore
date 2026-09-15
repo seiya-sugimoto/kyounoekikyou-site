@@ -1,0 +1,10 @@
+# 配信しないもの。assets.directory を "." にしているため、
+# ここに書かないとリポジトリの中身がそのまま公開される。
+# geonews-site で .git/config が誰でも読める状態で公開された実例がある（2026-09-12）。
+.git
+.git/**
+.gitignore
+.assetsignore
+wrangler.jsonc
+.wrangler
+README.md

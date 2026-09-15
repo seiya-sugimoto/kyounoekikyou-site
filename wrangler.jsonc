@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kyounoekikyou-site",
+  "compatibility_date": "2026-09-15",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": ".",
+    // .html の付いた URL をそのまま 200 で返す。既定では拡張子を落とした URL へ
+    // 307 で飛ばすが、アプリ（app/paywall.tsx）も App Store Connect に登録する URL も
+    // .html 付きを指す。リダイレクトを追わない検証相手に対して弱くなるため切る。
+    "html_handling": "none"
+  }
+}
